@@ -1,3 +1,7 @@
 .vs/*
 out/*
 build/*
+dist/*
+plugin/*
+slides/dist/*
+slides/plugin/*
