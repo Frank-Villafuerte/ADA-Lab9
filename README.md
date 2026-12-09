@@ -13,7 +13,7 @@ Implementación en C++ y evaluación experimental de tres enfoques para resolver
 
 Esta presentación fue desarrollada y probada con **reveal.js v6.0.1** (usando únicamente archivos fuente de texto plano y gráficos SVG).
 
-1. Descarga el paquete de **reveal.js v6.0.1** desde sus [Releases oficiales en GitHub](https://github.com).
+1. Descarga el paquete de **reveal.js v6.0.1** desde sus [Releases oficiales en GitHub](https://github.com/hakimel/reveal.js/).
 2. Copia las carpetas `dist/` y `plugin/` dentro del directorio `slides/` (junto a `index.html`).
 3. Levanta un servidor web local dentro de `slides/` (necesario para cargar `slides.md` y los `.svg`):
    ```bash
