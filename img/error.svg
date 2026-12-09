@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 660 380"
+   width="660"
+   height="380"
+   version="1.1"
+   id="svg37"
+   sodipodi:docname="error.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs37" />
+  <sodipodi:namedview
+     id="namedview37"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="660"
+       height="380"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <style
+     id="style1">
+    .axis { stroke: #6272a4; stroke-width: 1.5; }
+    .grid { stroke: #44475a; stroke-width: 1; stroke-dasharray: 4 4; }
+    .label { fill: #f8f8f2; font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; }
+    .axis-title { fill: #8be9fd; font-family: 'Segoe UI', system-ui, sans-serif; font-size: 14px; font-weight: 600; }
+    .bar { fill: #ff5555; rx: 4; }
+    .bar-val { fill: #ff5555; font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; font-weight: 700; text-anchor: middle; }
+    .opt-dot { fill: #50fa7b; }
+    .legend { fill: #f8f8f2; font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; }
+  </style>
+  <!-- Fondo del gráfico -->
+  <rect
+     x="70"
+     y="30"
+     width="565"
+     height="280"
+     rx="8"
+     fill="rgba(68, 71, 90, 0.35)"
+     id="rect1" />
+  <!-- Líneas guía (0%, 3%, 6%, 9%, 12%) -->
+  <line
+     x1="70"
+     y1="310"
+     x2="635"
+     y2="310"
+     class="axis"
+     id="line1" />
+  <line
+     x1="70"
+     y1="240"
+     x2="635"
+     y2="240"
+     class="grid"
+     id="line2" />
+  <line
+     x1="70"
+     y1="170"
+     x2="635"
+     y2="170"
+     class="grid"
+     id="line3" />
+  <line
+     x1="70"
+     y1="100"
+     x2="635"
+     y2="100"
+     class="grid"
+     id="line4" />
+  <line
+     x1="70"
+     y1="30"
+     x2="635"
+     y2="30"
+     class="axis"
+     id="line5" />
+  <!-- Eje Y -->
+  <line
+     x1="70"
+     y1="30"
+     x2="70"
+     y2="310"
+     class="axis"
+     id="line6" />
+  <text
+     x="60"
+     y="314"
+     text-anchor="end"
+     class="label"
+     id="text6">0%</text>
+  <text
+     x="60"
+     y="244"
+     text-anchor="end"
+     class="label"
+     id="text7">3%</text>
+  <text
+     x="60"
+     y="174"
+     text-anchor="end"
+     class="label"
+     id="text8">6%</text>
+  <text
+     x="60"
+     y="104"
+     text-anchor="end"
+     class="label"
+     id="text9">9%</text>
+  <text
+     x="60"
+     y="35"
+     text-anchor="end"
+     class="label"
+     id="text10">12%</text>
+  <text
+     x="-170"
+     y="20"
+     text-anchor="middle"
+     transform="rotate(-90)"
+     class="axis-title"
+     id="text11">Error relativo (%)</text>
+  <!-- Datos reales n = 1..20 (y=310 es 0%; escala: 23.333px por cada 1%) -->
+  <!-- n=1 (0%) -->
+  <circle
+     cx="88"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle11" />
+  <text
+     x="88"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text12">1</text>
+  <!-- n=2 (0%) -->
+  <circle
+     cx="116"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle12" />
+  <text
+     x="116"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text13">2</text>
+  <!-- n=3 (0%) -->
+  <circle
+     cx="144"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle13" />
+  <text
+     x="144"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text14">3</text>
+  <!-- n=4 (10%) -->
+  <rect
+     x="164"
+     y="76.699997"
+     width="16"
+     height="233.3"
+     class="bar"
+     id="rect14" />
+  <text
+     x="172"
+     y="68"
+     class="bar-val"
+     id="text15">10%</text>
+  <text
+     x="172"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text16">4</text>
+  <!-- n=5 (0%) -->
+  <circle
+     cx="200"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle16" />
+  <text
+     x="200"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text17">5</text>
+  <!-- n=6 (0%) -->
+  <circle
+     cx="228"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle17" />
+  <text
+     x="228"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text18">6</text>
+  <!-- n=7 (0%) -->
+  <circle
+     cx="256"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle18" />
+  <text
+     x="256"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text19">7</text>
+  <!-- n=8 (0%) -->
+  <circle
+     cx="284"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle19" />
+  <text
+     x="284"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text20">8</text>
+  <!-- n=9 (0%) -->
+  <circle
+     cx="312"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle20" />
+  <text
+     x="312"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text21">9</text>
+  <!-- n=10 (0%) -->
+  <circle
+     cx="340"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle21" />
+  <text
+     x="340"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text22">10</text>
+  <!-- n=11 (3%) -->
+  <rect
+     x="360"
+     y="240"
+     width="16"
+     height="70"
+     class="bar"
+     id="rect22" />
+  <text
+     x="368"
+     y="232"
+     class="bar-val"
+     id="text23">3%</text>
+  <text
+     x="368"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text24">11</text>
+  <!-- n=12 (0%) -->
+  <circle
+     cx="396"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle24" />
+  <text
+     x="396"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text25">12</text>
+  <!-- n=13 (0%) -->
+  <circle
+     cx="424"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle25" />
+  <text
+     x="424"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text26">13</text>
+  <!-- n=14 (0%) -->
+  <circle
+     cx="452"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle26" />
+  <text
+     x="452"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text27">14</text>
+  <!-- n=15 (0%) -->
+  <circle
+     cx="480"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle27" />
+  <text
+     x="480"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text28">15</text>
+  <!-- n=16 (0%) -->
+  <circle
+     cx="508"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle28" />
+  <text
+     x="508"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text29">16</text>
+  <!-- n=17 (0%) -->
+  <circle
+     cx="536"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle29" />
+  <text
+     x="536"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text30">17</text>
+  <!-- n=18 (1%) -->
+  <rect
+     x="556"
+     y="286.70001"
+     width="16"
+     height="23.299999"
+     class="bar"
+     id="rect30" />
+  <text
+     x="564"
+     y="278"
+     class="bar-val"
+     id="text31">1%</text>
+  <text
+     x="564"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text32">18</text>
+  <!-- n=19 (0%) -->
+  <circle
+     cx="592"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle32" />
+  <text
+     x="592"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text33">19</text>
+  <!-- n=20 (0%) -->
+  <circle
+     cx="620"
+     cy="310"
+     r="4.5"
+     class="opt-dot"
+     id="circle33" />
+  <text
+     x="620"
+     y="332"
+     text-anchor="middle"
+     class="label"
+     id="text34">20</text>
+  <text
+     x="352"
+     y="365"
+     text-anchor="middle"
+     class="axis-title"
+     id="text35">Longitud de varilla (n)</text>
+  <!-- Leyenda -->
+  <rect
+     x="435"
+     y="42"
+     width="185"
+     height="58"
+     rx="6"
+     fill="#282a36"
+     stroke="#6272a4"
+     id="rect35" />
+  <rect
+     x="448"
+     y="54"
+     width="14"
+     height="14"
+     rx="3"
+     fill="#ff5555"
+     id="rect36" />
+  <text
+     x="470"
+     y="66"
+     class="legend"
+     id="text36">Error &gt; 0% (Greedy)</text>
+  <circle
+     cx="455"
+     cy="84"
+     r="5"
+     fill="#50fa7b"
+     id="circle36" />
+  <text
+     x="470"
+     y="88"
+     class="legend"
+     id="text37">Óptimo alcanzado</text>
+</svg>

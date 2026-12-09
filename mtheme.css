@@ -1,0 +1,33 @@
+/* Tarjetas integradas con el tono Current Line (#44475a) de Dracula */
+.card {
+  background: rgba(68, 71, 90, 0.55);
+  border: 1px solid #6272a4;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.card-hover {
+  background: rgba(68, 71, 90, 0.55);
+  border-left: 4px solid #bd93f9; /* Púrpura Dracula */
+  border-radius: 8px;
+  padding: 14px 20px;
+}
+.card-title {
+  color: var(--r-link-color);
+  font-weight: 700;
+  font-size: 0.85em;
+  margin-bottom: 6px;
+}
+/* Subtítulos y bajadas */
+.subtitle {
+  color: #8be9fd; /* Cian Dracula */
+  font-size: 0.85em;
+  margin-bottom: 20px;
+}
+
+/* Clases rápidas para resaltar palabras en Markdown */
+.txt-best  { color: #50fa7b; font-weight: 700; } /* Verde: DP / Óptimo */
+.txt-greedy  { color: #8be9fd; font-weight: 700; } /* Cian: Greedy */
+.txt-warning  { color: #ffb86c; font-weight: 700; } /* Naranja: D&C / Advertencia */
+.txt-error   { color: #ff5555; font-weight: 700; } /* Rojo: Peor caso / Error */
+.txt-purple { color: #bd93f9; font-weight: 700; } /* Púrpura: Conceptos clave */

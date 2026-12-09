@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 920 350"
+   width="920"
+   height="350"
+   version="1.1"
+   id="svg20"
+   sodipodi:docname="treedc.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs20" />
+  <sodipodi:namedview
+     id="namedview20"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="920"
+       height="350"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <style
+     id="style1">
+    .linea { stroke: #6272a4; stroke-width: 2.2; }
+    .grupo-borde { fill: rgba(68, 71, 90, 0.25); stroke: #6272a4; stroke-width: 1.5; stroke-dasharray: 5 4; }
+    .nodo { fill: #44475a; stroke: #bd93f9; stroke-width: 2; }
+    .nodo-rep { fill: #ffb86c; stroke: #f8f8f2; stroke-width: 2; }
+    .texto {
+      fill: #f8f8f2;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+    .texto-rep {
+      fill: #282a36;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+    .plus {
+      fill: #8be9fd;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+  </style>
+  <!-- Nivel 0: R(4) -->
+  <g
+     transform="translate(460,38)"
+     id="g1">
+    <rect
+       x="-46"
+       y="-24"
+       width="92"
+       height="48"
+       rx="10"
+       class="nodo"
+       id="rect1" />
+    <text
+       class="texto"
+       id="text1">R(4)</text>
+  </g>
+  <!-- Líneas Nivel 0 -> Nivel 1 (3 pares de llamadas: i=1, i=2, i=3) -->
+  <line
+     x1="460"
+     y1="62"
+     x2="155"
+     y2="140"
+     class="linea"
+     id="line1" />
+  <line
+     x1="460"
+     y1="62"
+     x2="460"
+     y2="140"
+     class="linea"
+     id="line2" />
+  <line
+     x1="460"
+     y1="62"
+     x2="765"
+     y2="140"
+     class="linea"
+     id="line3" />
+  <!-- Par i=1: R(1) + R(3) -->
+  <rect
+     x="45"
+     y="140"
+     width="220"
+     height="64"
+     rx="12"
+     class="grupo-borde"
+     id="rect3" />
+  <g
+     transform="translate(102,172)"
+     id="g4">
+    <rect
+       x="-40"
+       y="-22"
+       width="80"
+       height="44"
+       rx="8"
+       class="nodo-rep"
+       id="rect4" />
+    <text
+       class="texto-rep"
+       id="text4">R(1)</text>
+  </g>
+  <text
+     x="155"
+     y="172"
+     class="plus"
+     id="text5">+</text>
+  <g
+     transform="translate(208,172)"
+     id="g6">
+    <rect
+       x="-40"
+       y="-22"
+       width="80"
+       height="44"
+       rx="8"
+       class="nodo-rep"
+       id="rect5" />
+    <text
+       class="texto-rep"
+       id="text6">R(3)</text>
+  </g>
+  <!-- Par i=2: R(2) + R(2) -->
+  <rect
+     x="350"
+     y="140"
+     width="220"
+     height="64"
+     rx="12"
+     class="grupo-borde"
+     id="rect6" />
+  <g
+     transform="translate(407,172)"
+     id="g7">
+    <rect
+       x="-40"
+       y="-22"
+       width="80"
+       height="44"
+       rx="8"
+       class="nodo-rep"
+       id="rect7" />
+    <text
+       class="texto-rep"
+       id="text7">R(2)</text>
+  </g>
+  <text
+     x="460"
+     y="172"
+     class="plus"
+     id="text8">+</text>
+  <g
+     transform="translate(513,172)"
+     id="g9">
+    <rect
+       x="-40"
+       y="-22"
+       width="80"
+       height="44"
+       rx="8"
+       class="nodo-rep"
+       id="rect8" />
+    <text
+       class="texto-rep"
+       id="text9">R(2)</text>
+  </g>
+  <!-- Par i=3: R(3) + R(1) -->
+  <rect
+     x="655"
+     y="140"
+     width="220"
+     height="64"
+     rx="12"
+     class="grupo-borde"
+     id="rect9" />
+  <g
+     transform="translate(712,172)"
+     id="g10">
+    <rect
+       x="-40"
+       y="-22"
+       width="80"
+       height="44"
+       rx="8"
+       class="nodo-rep"
+       id="rect10" />
+    <text
+       class="texto-rep"
+       id="text10">R(3)</text>
+  </g>
+  <text
+     x="765"
+     y="172"
+     class="plus"
+     id="text11">+</text>
+  <g
+     transform="translate(818,172)"
+     id="g12">
+    <rect
+       x="-40"
+       y="-22"
+       width="80"
+       height="44"
+       rx="8"
+       class="nodo-rep"
+       id="rect11" />
+    <text
+       class="texto-rep"
+       id="text12">R(1)</text>
+  </g>
+  <!-- Líneas Nivel 1 -> Nivel 2 (Expansión de R(3) y R(2)) -->
+  <line
+     x1="208"
+     y1="204"
+     x2="120"
+     y2="275"
+     class="linea"
+     id="line12" />
+  <line
+     x1="208"
+     y1="204"
+     x2="310"
+     y2="275"
+     class="linea"
+     id="line13" />
+  <line
+     x1="407"
+     y1="204"
+     x2="460"
+     y2="275"
+     class="linea"
+     id="line14" />
+  <line
+     x1="712"
+     y1="204"
+     x2="640"
+     y2="275"
+     class="linea"
+     id="line15" />
+  <line
+     x1="712"
+     y1="204"
+     x2="815"
+     y2="275"
+     class="linea"
+     id="line16" />
+  <!-- Nivel 2: Subllamadas -->
+  <g
+     transform="translate(120,300)"
+     id="g16">
+    <rect
+       x="-65"
+       y="-22"
+       width="130"
+       height="44"
+       rx="8"
+       class="nodo"
+       id="rect16" />
+    <text
+       class="texto"
+       id="text16">R(1) + R(2)</text>
+  </g>
+  <g
+     transform="translate(310,300)"
+     id="g17">
+    <rect
+       x="-65"
+       y="-22"
+       width="130"
+       height="44"
+       rx="8"
+       class="nodo"
+       id="rect17" />
+    <text
+       class="texto"
+       id="text17">R(2) + R(1)</text>
+  </g>
+  <g
+     transform="translate(460,300)"
+     id="g18">
+    <rect
+       x="-65"
+       y="-22"
+       width="130"
+       height="44"
+       rx="8"
+       class="nodo"
+       id="rect18" />
+    <text
+       class="texto"
+       id="text18">R(1) + R(1)</text>
+  </g>
+  <g
+     transform="translate(640,300)"
+     id="g19">
+    <rect
+       x="-65"
+       y="-22"
+       width="130"
+       height="44"
+       rx="8"
+       class="nodo"
+       id="rect19" />
+    <text
+       class="texto"
+       id="text19">R(1) + R(2)</text>
+  </g>
+  <g
+     transform="translate(815,300)"
+     id="g20">
+    <rect
+       x="-65"
+       y="-22"
+       width="130"
+       height="44"
+       rx="8"
+       class="nodo"
+       id="rect20" />
+    <text
+       class="texto"
+       id="text20">R(2) + R(1)</text>
+  </g>
+</svg>
